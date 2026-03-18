@@ -1,0 +1,58 @@
+[project]
+name = "rfp-ofsaa-backend"
+version = "1.0.0"
+description = "RFP Knowledge Ingestion API with OFSAA/FCCM Processing"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi>=0.115.0",
+    "uvicorn[standard]>=0.32.0",
+    "python-multipart>=0.0.18",
+    "llama-index>=0.12.0",
+    "llama-index-llms-openrouter>=0.3.0",
+    "llama-index-embeddings-openai>=0.3.0",
+    "llama-index-vector-stores-qdrant>=0.4.0",
+    "qdrant-client>=1.12.0",
+    "pandas>=2.2.0",
+    "openpyxl>=3.1.0",
+    "xlrd>=2.0.0",
+    "pymupdf>=1.25.0",
+    "python-dotenv>=1.0.0",
+    "pydantic>=2.10.0",
+    "pydantic-settings>=2.6.0",
+    "scikit-learn>=1.6.0",
+    "numpy>=2.0.0",
+    "python-docx>=1.1.0",
+    "reportlab>=4.2.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0.0",
+    "pytest-asyncio>=0.24.0",
+    "httpx>=0.28.0",
+    "ruff>=0.8.0",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["app"]
+
+[tool.uv]
+dev-dependencies = [
+    "pytest>=8.0.0",
+    "pytest-asyncio>=0.24.0",
+    "httpx>=0.28.0",
+    "ruff>=0.8.0",
+]
+
+[tool.ruff]
+target-version = "py311"
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "UP", "B", "C4"]
+ignore = ["E501"]

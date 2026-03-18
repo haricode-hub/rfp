@@ -1,0 +1,22 @@
+# Qdrant data
+qdrant_data/
+backend/qdrant_data/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Environment
+.env
+.env.*
+
+# Node
+node_modules/
+
+# Uploads (data files)
+uploads/
+backend/uploads/
+
+# Ignore all markdown files
+*.md

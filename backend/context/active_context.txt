@@ -1,0 +1,81 @@
+JMR Infotech – Detailed Company & OFSAA Capability Document
+1. Company Overview — Expanded
+Founded in 2007 and headquartered in Bangalore, India, JMR Infotech is led by Dr. Jayafar Moidu (Founder &
+CEO), an industry veteran with extensive banking and technology experience.
+Size and Global Presence
+JMR Infotech employs over 600+ domain experts across technology and banking domains and operates in more
+than 30 offices globally, spanning over 75 countries including Africa, the Middle East, Asia-Pacific, the Caribbean,
+and the Americas.
+Client Footprint
+The company has served 175+ customers globally, delivering more than 350 customer engagements, with annual
+active clients typically ranging between 35 and 50 organizations.
+Industry Recognition
+JMR Infotech is recognized as the world’s first Oracle Platinum Partner fully specialized in Oracle Financial
+Services solutions, covering the complete Oracle Financial Services Analytical Applications (OFSAA) suite and
+Oracle FLEXCUBE.
+Unique Engagement Model
+JMR follows an 'Extended Arm' engagement model, acting as an integrated extension of the client’s IT and
+banking teams by combining insourcing and outsourcing to reduce costs and improve delivery predictability.
+2. Core Services & Business Functions
+End-to-End Oracle Financial Services Solutions
+JMR Infotech delivers consulting, implementation, support, and managed services across Oracle’s financial
+services product suite.
+Core Banking
+Oracle FLEXCUBE Universal Banking (FCUBS) for retail, corporate, and Islamic banking, including
+implementation, migration, upgrades, testing, and ongoing support.
+Direct & Digital Channels
+Oracle Banking Digital Experience (OBDX) for mobile, internet, self-service, and omnichannel banking integration.
+Analytics & Compliance
+Oracle Financial Services Analytical Applications (OFSAA) for analytics, risk, compliance, and performance
+management, integrated with banks’ operational data for regulatory and enterprise intelligence.
+Managed Services
+24×7 SLA-based managed services covering core banking, analytics, middleware, databases, and digital
+platforms, with strong delivery presence in the MENA region.
+Testing & Quality Assurance
+Comprehensive software testing services including functional, automation, performance, and security testing.
+3. Technology Stack & Platforms
+Oracle FSGBU Solutions
+Oracle FLEXCUBE Universal Banking System, Oracle Banking Digital Experience (OBDX), Oracle Financial
+Services Analytical Applications (OFSAA), Oracle E-Business Suite, Oracle Fusion Cloud, Oracle Analytics Server
+and Oracle BI Publisher.
+Cloud & Infrastructure
+Oracle Cloud Infrastructure (OCI) supporting scalable, secure, and high-availability deployments.
+Enterprise Middleware & Database
+Oracle WebLogic, Oracle Database, and enterprise middleware for seamless system integration.
+Complementary Integrations
+API frameworks for Open Banking, microservices architectures, digital KYC integrations (e.g., Jumio, Experian),
+and third-party wallet and payment platforms.
+4. OFSAA — Detailed Focus
+Enterprise Risk Management
+Credit risk, market risk, liquidity risk modeling, and integrated enterprise risk reporting.
+Compliance & Financial Crime
+OFSAA Financial Crime and Compliance Management (FCCM) modules supporting AML, KYC, suspicious
+transaction monitoring, real-time risk scoring, and regulatory reporting.
+Customer Insight & Analytics
+Customer behavior analytics, profitability analysis, and cross-sell/up-sell intelligence.
+Performance Management
+Funds transfer pricing, profitability reporting, and enterprise performance dashboards.
+Regulatory Reporting
+Compliance frameworks aligned with Basel II/III/IV and local regulatory mandates.
+5. Notable OFSAA Implementation Cases
+Cooperative Bank of Oromia, Ethiopia
+Successful deployment of OFSAA Financial Crime and Compliance Management (FCCM), processing analytics
+for over 14 million customer records and enabling enterprise-scale AML automation and regulatory reporting.
+First MicroFinance Bank, Afghanistan
+Implementation of OFSAA AML/KYC modules alongside core banking modernization, strengthening compliance
+and fraud prevention capabilities.
+Note: Several OFSAA engagements are part of confidential, large-scale transformation programs and are not
+publicly disclosed.
+6. Industry Validation & Strategic Position
+Oracle Partnership
+Certified Oracle Platinum Partner with specialization across all Oracle Financial Services Global Business Unit
+(FSGBU) offerings.
+Recognition
+Recipient of awards for leadership in core banking technology across the Middle East and Africa.
+Digital Innovation
+Active participation in Oracle AI World 2025, showcasing AI-enabled accelerators integrated with OFSAA and
+banking analytics platforms.
+7. Market Position & Value Proposition
+Strong BFSI domain specialization, end-to-end service delivery capabilities, cost-efficient engagement models,
+and proven execution across diverse regulatory and geographic environments including Africa, MENA, APAC, and
+Latin America.
